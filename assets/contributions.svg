@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="252" viewBox="0 0 1200 252">
-<title>heyohjayy: 519 contributions in 2026</title>
+<title>heyohjayy: 589 contributions in 2026</title>
 <rect width="1200" height="252" rx="16" fill="#f8fbff"/>
 <defs>
 <pattern id="dither0" width="8" height="8" patternUnits="userSpaceOnUse">
@@ -64,7 +64,7 @@
 </defs>
 <g font-family="Consolas,monospace" fill="#61778c" font-size="12">
 <text x="28" y="28" letter-spacing="2">I'VE BEEN BUSY 😎</text>
-<text x="1172" y="28" text-anchor="end">519 contributions in 2026</text>
+<text x="1172" y="28" text-anchor="end">589 contributions in 2026</text>
 <text x="11" y="94">M</text>
 <text x="11" y="134">W</text>
 <text x="11" y="174">F</text>
@@ -917,42 +917,42 @@
 <g data-date="2026-09-10" data-count="0" data-level="NONE"><title>2026-09-10: 0 contributions</title>
 <rect x="786" y="142" width="17" height="17" rx="3" fill="#e5eef6"/>
 </g>
-<g data-date="2026-09-11" data-count="9" data-level="FIRST_QUARTILE"><title>2026-09-11: 9 contributions</title>
-<rect x="786" y="162" width="17" height="17" rx="3" fill="#8fc7ed"/>
-<rect x="786" y="162" width="17" height="17" rx="3" fill="url(#dither1)" opacity=".3">
+<g data-date="2026-09-11" data-count="9" data-level="SECOND_QUARTILE"><title>2026-09-11: 9 contributions</title>
+<rect x="786" y="162" width="17" height="17" rx="3" fill="#4ba8e1"/>
+<rect x="786" y="162" width="17" height="17" rx="3" fill="url(#dither2)" opacity=".3">
 <animate begin="3.2s" attributeName="opacity" values=".3;.3" keyTimes="0.000000;1.000000" dur="44.970s" repeatCount="indefinite"/>
 </rect>
 </g>
 <g data-date="2026-09-12" data-count="0" data-level="NONE"><title>2026-09-12: 0 contributions</title>
 <rect x="786" y="182" width="17" height="17" rx="3" fill="#e5eef6"/>
 </g>
-<g data-date="2026-09-13" data-count="6" data-level="FIRST_QUARTILE"><title>2026-09-13: 6 contributions</title>
-<rect x="807" y="62" width="17" height="17" rx="3" fill="#8fc7ed"/>
-<rect x="807" y="62" width="17" height="17" rx="3" fill="url(#dither1)" opacity=".3">
+<g data-date="2026-09-13" data-count="6" data-level="SECOND_QUARTILE"><title>2026-09-13: 6 contributions</title>
+<rect x="807" y="62" width="17" height="17" rx="3" fill="#4ba8e1"/>
+<rect x="807" y="62" width="17" height="17" rx="3" fill="url(#dither2)" opacity=".3">
 <animate begin="3.2s" attributeName="opacity" values=".3;.3" keyTimes="0.000000;1.000000" dur="44.970s" repeatCount="indefinite"/>
 </rect>
 </g>
-<g data-date="2026-09-14" data-count="6" data-level="FIRST_QUARTILE"><title>2026-09-14: 6 contributions</title>
-<rect x="807" y="82" width="17" height="17" rx="3" fill="#8fc7ed"/>
-<rect x="807" y="82" width="17" height="17" rx="3" fill="url(#dither1)" opacity=".3">
+<g data-date="2026-09-14" data-count="6" data-level="SECOND_QUARTILE"><title>2026-09-14: 6 contributions</title>
+<rect x="807" y="82" width="17" height="17" rx="3" fill="#4ba8e1"/>
+<rect x="807" y="82" width="17" height="17" rx="3" fill="url(#dither2)" opacity=".3">
 <animate begin="3.2s" attributeName="opacity" values=".3;.3" keyTimes="0.000000;1.000000" dur="44.970s" repeatCount="indefinite"/>
 </rect>
 </g>
-<g data-date="2026-09-15" data-count="16" data-level="SECOND_QUARTILE"><title>2026-09-15: 16 contributions</title>
-<rect x="807" y="102" width="17" height="17" rx="3" fill="#4ba8e1"/>
-<rect x="807" y="102" width="17" height="17" rx="3" fill="url(#dither2)" opacity=".3">
+<g data-date="2026-09-15" data-count="16" data-level="FOURTH_QUARTILE"><title>2026-09-15: 16 contributions</title>
+<rect x="807" y="102" width="17" height="17" rx="3" fill="#086caf"/>
+<rect x="807" y="102" width="17" height="17" rx="3" fill="url(#dither4)" opacity=".3">
 <animate begin="3.2s" attributeName="opacity" values=".3;.3" keyTimes="0.000000;1.000000" dur="44.970s" repeatCount="indefinite"/>
 </rect>
 </g>
-<g data-date="2026-09-16" data-count="15" data-level="SECOND_QUARTILE"><title>2026-09-16: 15 contributions</title>
-<rect x="807" y="122" width="17" height="17" rx="3" fill="#4ba8e1"/>
-<rect x="807" y="122" width="17" height="17" rx="3" fill="url(#dither2)" opacity=".3">
+<g data-date="2026-09-16" data-count="15" data-level="THIRD_QUARTILE"><title>2026-09-16: 15 contributions</title>
+<rect x="807" y="122" width="17" height="17" rx="3" fill="#167fbe"/>
+<rect x="807" y="122" width="17" height="17" rx="3" fill="url(#dither3)" opacity=".3">
 <animate begin="3.2s" attributeName="opacity" values=".3;.3" keyTimes="0.000000;1.000000" dur="44.970s" repeatCount="indefinite"/>
 </rect>
 </g>
-<g data-date="2026-09-17" data-count="6" data-level="FIRST_QUARTILE"><title>2026-09-17: 6 contributions</title>
-<rect x="807" y="142" width="17" height="17" rx="3" fill="#8fc7ed"/>
-<rect x="807" y="142" width="17" height="17" rx="3" fill="url(#dither1)" opacity=".3">
+<g data-date="2026-09-17" data-count="6" data-level="SECOND_QUARTILE"><title>2026-09-17: 6 contributions</title>
+<rect x="807" y="142" width="17" height="17" rx="3" fill="#4ba8e1"/>
+<rect x="807" y="142" width="17" height="17" rx="3" fill="url(#dither2)" opacity=".3">
 <animate begin="3.2s" attributeName="opacity" values=".3;.3" keyTimes="0.000000;1.000000" dur="44.970s" repeatCount="indefinite"/>
 </rect>
 </g>
@@ -962,9 +962,9 @@
 <animate begin="3.2s" attributeName="opacity" values=".3;.3" keyTimes="0.000000;1.000000" dur="44.970s" repeatCount="indefinite"/>
 </rect>
 </g>
-<g data-date="2026-09-19" data-count="8" data-level="FIRST_QUARTILE"><title>2026-09-19: 8 contributions</title>
-<rect x="807" y="182" width="17" height="17" rx="3" fill="#8fc7ed"/>
-<rect x="807" y="182" width="17" height="17" rx="3" fill="url(#dither1)" opacity=".3">
+<g data-date="2026-09-19" data-count="8" data-level="SECOND_QUARTILE"><title>2026-09-19: 8 contributions</title>
+<rect x="807" y="182" width="17" height="17" rx="3" fill="#4ba8e1"/>
+<rect x="807" y="182" width="17" height="17" rx="3" fill="url(#dither2)" opacity=".3">
 <animate begin="3.2s" attributeName="opacity" values=".3;.3" keyTimes="0.000000;1.000000" dur="44.970s" repeatCount="indefinite"/>
 </rect>
 </g>
@@ -998,21 +998,21 @@
 <g data-date="2026-09-27" data-count="0" data-level="NONE"><title>2026-09-27: 0 contributions</title>
 <rect x="849" y="62" width="17" height="17" rx="3" fill="#e5eef6"/>
 </g>
-<g data-date="2026-09-28" data-count="19" data-level="SECOND_QUARTILE"><title>2026-09-28: 19 contributions</title>
-<rect x="849" y="82" width="17" height="17" rx="3" fill="#4ba8e1"/>
-<rect x="849" y="82" width="17" height="17" rx="3" fill="url(#dither2)" opacity=".3">
+<g data-date="2026-09-28" data-count="19" data-level="FOURTH_QUARTILE"><title>2026-09-28: 19 contributions</title>
+<rect x="849" y="82" width="17" height="17" rx="3" fill="#086caf"/>
+<rect x="849" y="82" width="17" height="17" rx="3" fill="url(#dither4)" opacity=".3">
 <animate begin="3.2s" attributeName="opacity" values=".3;.3" keyTimes="0.000000;1.000000" dur="44.970s" repeatCount="indefinite"/>
 </rect>
 </g>
-<g data-date="2026-09-29" data-count="25" data-level="SECOND_QUARTILE"><title>2026-09-29: 25 contributions</title>
-<rect x="849" y="102" width="17" height="17" rx="3" fill="#4ba8e1"/>
-<rect x="849" y="102" width="17" height="17" rx="3" fill="url(#dither2)" opacity=".3">
+<g data-date="2026-09-29" data-count="25" data-level="FOURTH_QUARTILE"><title>2026-09-29: 25 contributions</title>
+<rect x="849" y="102" width="17" height="17" rx="3" fill="#086caf"/>
+<rect x="849" y="102" width="17" height="17" rx="3" fill="url(#dither4)" opacity=".3">
 <animate begin="3.2s" attributeName="opacity" values=".3;.3" keyTimes="0.000000;1.000000" dur="44.970s" repeatCount="indefinite"/>
 </rect>
 </g>
-<g data-date="2026-09-30" data-count="16" data-level="SECOND_QUARTILE"><title>2026-09-30: 16 contributions</title>
-<rect x="849" y="122" width="17" height="17" rx="3" fill="#4ba8e1"/>
-<rect x="849" y="122" width="17" height="17" rx="3" fill="url(#dither2)" opacity=".3">
+<g data-date="2026-09-30" data-count="16" data-level="FOURTH_QUARTILE"><title>2026-09-30: 16 contributions</title>
+<rect x="849" y="122" width="17" height="17" rx="3" fill="#086caf"/>
+<rect x="849" y="122" width="17" height="17" rx="3" fill="url(#dither4)" opacity=".3">
 <animate begin="3.2s" attributeName="opacity" values=".3;.3" keyTimes="0.000000;1.000000" dur="44.970s" repeatCount="indefinite"/>
 </rect>
 </g>
@@ -1026,9 +1026,9 @@
 <g data-date="2026-10-02" data-count="0" data-level="NONE"><title>2026-10-02: 0 contributions</title>
 <rect x="849" y="162" width="17" height="17" rx="3" fill="#e5eef6"/>
 </g>
-<g data-date="2026-10-03" data-count="16" data-level="SECOND_QUARTILE"><title>2026-10-03: 16 contributions</title>
-<rect x="849" y="182" width="17" height="17" rx="3" fill="#4ba8e1"/>
-<rect x="849" y="182" width="17" height="17" rx="3" fill="url(#dither2)" opacity=".3">
+<g data-date="2026-10-03" data-count="16" data-level="FOURTH_QUARTILE"><title>2026-10-03: 16 contributions</title>
+<rect x="849" y="182" width="17" height="17" rx="3" fill="#086caf"/>
+<rect x="849" y="182" width="17" height="17" rx="3" fill="url(#dither4)" opacity=".3">
 <animate begin="3.2s" attributeName="opacity" values=".3;.3" keyTimes="0.000000;1.000000" dur="44.970s" repeatCount="indefinite"/>
 </rect>
 </g>
@@ -1050,9 +1050,9 @@
 <animate begin="3.2s" attributeName="opacity" values=".3;.3" keyTimes="0.000000;1.000000" dur="44.970s" repeatCount="indefinite"/>
 </rect>
 </g>
-<g data-date="2026-10-07" data-count="9" data-level="FIRST_QUARTILE"><title>2026-10-07: 9 contributions</title>
-<rect x="870" y="122" width="17" height="17" rx="3" fill="#8fc7ed"/>
-<rect x="870" y="122" width="17" height="17" rx="3" fill="url(#dither1)" opacity=".3">
+<g data-date="2026-10-07" data-count="9" data-level="SECOND_QUARTILE"><title>2026-10-07: 9 contributions</title>
+<rect x="870" y="122" width="17" height="17" rx="3" fill="#4ba8e1"/>
+<rect x="870" y="122" width="17" height="17" rx="3" fill="url(#dither2)" opacity=".3">
 <animate begin="3.2s" attributeName="opacity" values=".3;.3" keyTimes="0.000000;1.000000" dur="44.970s" repeatCount="indefinite"/>
 </rect>
 </g>
@@ -1089,21 +1089,21 @@
 <animate begin="3.2s" attributeName="opacity" values=".3;.3" keyTimes="0.000000;1.000000" dur="44.970s" repeatCount="indefinite"/>
 </rect>
 </g>
-<g data-date="2026-10-14" data-count="9" data-level="FIRST_QUARTILE"><title>2026-10-14: 9 contributions</title>
-<rect x="891" y="122" width="17" height="17" rx="3" fill="#8fc7ed"/>
-<rect x="891" y="122" width="17" height="17" rx="3" fill="url(#dither1)" opacity=".3">
+<g data-date="2026-10-14" data-count="9" data-level="SECOND_QUARTILE"><title>2026-10-14: 9 contributions</title>
+<rect x="891" y="122" width="17" height="17" rx="3" fill="#4ba8e1"/>
+<rect x="891" y="122" width="17" height="17" rx="3" fill="url(#dither2)" opacity=".3">
 <animate begin="3.2s" attributeName="opacity" values=".3;.3" keyTimes="0.000000;1.000000" dur="44.970s" repeatCount="indefinite"/>
 </rect>
 </g>
-<g data-date="2026-10-15" data-count="6" data-level="FIRST_QUARTILE"><title>2026-10-15: 6 contributions</title>
-<rect x="891" y="142" width="17" height="17" rx="3" fill="#8fc7ed"/>
-<rect x="891" y="142" width="17" height="17" rx="3" fill="url(#dither1)" opacity=".3">
+<g data-date="2026-10-15" data-count="6" data-level="SECOND_QUARTILE"><title>2026-10-15: 6 contributions</title>
+<rect x="891" y="142" width="17" height="17" rx="3" fill="#4ba8e1"/>
+<rect x="891" y="142" width="17" height="17" rx="3" fill="url(#dither2)" opacity=".3">
 <animate begin="3.2s" attributeName="opacity" values=".3;.3" keyTimes="0.000000;1.000000" dur="44.970s" repeatCount="indefinite"/>
 </rect>
 </g>
-<g data-date="2026-10-16" data-count="14" data-level="FIRST_QUARTILE"><title>2026-10-16: 14 contributions</title>
-<rect x="891" y="162" width="17" height="17" rx="3" fill="#8fc7ed"/>
-<rect x="891" y="162" width="17" height="17" rx="3" fill="url(#dither1)" opacity=".3">
+<g data-date="2026-10-16" data-count="14" data-level="THIRD_QUARTILE"><title>2026-10-16: 14 contributions</title>
+<rect x="891" y="162" width="17" height="17" rx="3" fill="#167fbe"/>
+<rect x="891" y="162" width="17" height="17" rx="3" fill="url(#dither3)" opacity=".3">
 <animate begin="3.2s" attributeName="opacity" values=".3;.3" keyTimes="0.000000;1.000000" dur="44.970s" repeatCount="indefinite"/>
 </rect>
 </g>
@@ -1149,15 +1149,15 @@
 <g data-date="2026-10-29" data-count="0" data-level="NONE"><title>2026-10-29: 0 contributions</title>
 <rect x="933" y="142" width="17" height="17" rx="3" fill="#e5eef6"/>
 </g>
-<g data-date="2026-10-30" data-count="21" data-level="SECOND_QUARTILE"><title>2026-10-30: 21 contributions</title>
-<rect x="933" y="162" width="17" height="17" rx="3" fill="#4ba8e1"/>
-<rect x="933" y="162" width="17" height="17" rx="3" fill="url(#dither2)" opacity=".3">
+<g data-date="2026-10-30" data-count="21" data-level="FOURTH_QUARTILE"><title>2026-10-30: 21 contributions</title>
+<rect x="933" y="162" width="17" height="17" rx="3" fill="#086caf"/>
+<rect x="933" y="162" width="17" height="17" rx="3" fill="url(#dither4)" opacity=".3">
 <animate begin="3.2s" attributeName="opacity" values=".3;.3" keyTimes="0.000000;1.000000" dur="44.970s" repeatCount="indefinite"/>
 </rect>
 </g>
-<g data-date="2026-10-31" data-count="40" data-level="THIRD_QUARTILE"><title>2026-10-31: 40 contributions</title>
-<rect x="933" y="182" width="17" height="17" rx="3" fill="#167fbe"/>
-<rect x="933" y="182" width="17" height="17" rx="3" fill="url(#dither3)" opacity=".3">
+<g data-date="2026-10-31" data-count="40" data-level="FOURTH_QUARTILE"><title>2026-10-31: 40 contributions</title>
+<rect x="933" y="182" width="17" height="17" rx="3" fill="#086caf"/>
+<rect x="933" y="182" width="17" height="17" rx="3" fill="url(#dither4)" opacity=".3">
 <animate begin="3.2s" attributeName="opacity" values=".3;.3" keyTimes="0.000000;1.000000" dur="44.970s" repeatCount="indefinite"/>
 </rect>
 </g>
@@ -1165,15 +1165,15 @@
 <g data-date="2026-11-01" data-count="0" data-level="NONE"><title>2026-11-01: 0 contributions</title>
 <rect x="954" y="62" width="17" height="17" rx="3" fill="#e5eef6"/>
 </g>
-<g data-date="2026-11-02" data-count="13" data-level="FIRST_QUARTILE"><title>2026-11-02: 13 contributions</title>
-<rect x="954" y="82" width="17" height="17" rx="3" fill="#8fc7ed"/>
-<rect x="954" y="82" width="17" height="17" rx="3" fill="url(#dither1)" opacity=".3">
+<g data-date="2026-11-02" data-count="13" data-level="THIRD_QUARTILE"><title>2026-11-02: 13 contributions</title>
+<rect x="954" y="82" width="17" height="17" rx="3" fill="#167fbe"/>
+<rect x="954" y="82" width="17" height="17" rx="3" fill="url(#dither3)" opacity=".3">
 <animate begin="3.2s" attributeName="opacity" values=".3;.3" keyTimes="0.000000;1.000000" dur="44.970s" repeatCount="indefinite"/>
 </rect>
 </g>
-<g data-date="2026-11-03" data-count="8" data-level="FIRST_QUARTILE"><title>2026-11-03: 8 contributions</title>
-<rect x="954" y="102" width="17" height="17" rx="3" fill="#8fc7ed"/>
-<rect x="954" y="102" width="17" height="17" rx="3" fill="url(#dither1)" opacity=".3">
+<g data-date="2026-11-03" data-count="8" data-level="SECOND_QUARTILE"><title>2026-11-03: 8 contributions</title>
+<rect x="954" y="102" width="17" height="17" rx="3" fill="#4ba8e1"/>
+<rect x="954" y="102" width="17" height="17" rx="3" fill="url(#dither2)" opacity=".3">
 <animate begin="3.2s" attributeName="opacity" values=".3;.3" keyTimes="0.000000;1.000000" dur="44.970s" repeatCount="indefinite"/>
 </rect>
 </g>
@@ -1183,36 +1183,36 @@
 <animate begin="3.2s" attributeName="opacity" values=".3;.3" keyTimes="0.000000;1.000000" dur="44.970s" repeatCount="indefinite"/>
 </rect>
 </g>
-<g data-date="2026-11-05" data-count="15" data-level="SECOND_QUARTILE"><title>2026-11-05: 15 contributions</title>
-<rect x="954" y="142" width="17" height="17" rx="3" fill="#4ba8e1"/>
-<rect x="954" y="142" width="17" height="17" rx="3" fill="url(#dither2)" opacity=".3">
+<g data-date="2026-11-05" data-count="15" data-level="THIRD_QUARTILE"><title>2026-11-05: 15 contributions</title>
+<rect x="954" y="142" width="17" height="17" rx="3" fill="#167fbe"/>
+<rect x="954" y="142" width="17" height="17" rx="3" fill="url(#dither3)" opacity=".3">
 <animate begin="3.2s" attributeName="opacity" values=".3;.3" keyTimes="0.000000;1.000000" dur="44.970s" repeatCount="indefinite"/>
 </rect>
 </g>
-<g data-date="2026-11-06" data-count="19" data-level="SECOND_QUARTILE"><title>2026-11-06: 19 contributions</title>
-<rect x="954" y="162" width="17" height="17" rx="3" fill="#4ba8e1"/>
-<rect x="954" y="162" width="17" height="17" rx="3" fill="url(#dither2)" opacity=".3">
+<g data-date="2026-11-06" data-count="19" data-level="FOURTH_QUARTILE"><title>2026-11-06: 19 contributions</title>
+<rect x="954" y="162" width="17" height="17" rx="3" fill="#086caf"/>
+<rect x="954" y="162" width="17" height="17" rx="3" fill="url(#dither4)" opacity=".3">
 <animate begin="3.2s" attributeName="opacity" values=".3;.3" keyTimes="0.000000;1.000000" dur="44.970s" repeatCount="indefinite"/>
 </rect>
 </g>
-<g data-date="2026-11-07" data-count="9" data-level="FIRST_QUARTILE"><title>2026-11-07: 9 contributions</title>
-<rect x="954" y="182" width="17" height="17" rx="3" fill="#8fc7ed"/>
-<rect x="954" y="182" width="17" height="17" rx="3" fill="url(#dither1)" opacity=".3">
+<g data-date="2026-11-07" data-count="9" data-level="SECOND_QUARTILE"><title>2026-11-07: 9 contributions</title>
+<rect x="954" y="182" width="17" height="17" rx="3" fill="#4ba8e1"/>
+<rect x="954" y="182" width="17" height="17" rx="3" fill="url(#dither2)" opacity=".3">
 <animate begin="3.2s" attributeName="opacity" values=".3;.3" keyTimes="0.000000;1.000000" dur="44.970s" repeatCount="indefinite"/>
 </rect>
 </g>
 <g data-date="2026-11-08" data-count="0" data-level="NONE"><title>2026-11-08: 0 contributions</title>
 <rect x="975" y="62" width="17" height="17" rx="3" fill="#e5eef6"/>
 </g>
-<g data-date="2026-11-09" data-count="13" data-level="FIRST_QUARTILE"><title>2026-11-09: 13 contributions</title>
-<rect x="975" y="82" width="17" height="17" rx="3" fill="#8fc7ed"/>
-<rect x="975" y="82" width="17" height="17" rx="3" fill="url(#dither1)" opacity=".3">
+<g data-date="2026-11-09" data-count="13" data-level="THIRD_QUARTILE"><title>2026-11-09: 13 contributions</title>
+<rect x="975" y="82" width="17" height="17" rx="3" fill="#167fbe"/>
+<rect x="975" y="82" width="17" height="17" rx="3" fill="url(#dither3)" opacity=".3">
 <animate begin="3.2s" attributeName="opacity" values=".3;.3" keyTimes="0.000000;1.000000" dur="44.970s" repeatCount="indefinite"/>
 </rect>
 </g>
-<g data-date="2026-11-10" data-count="9" data-level="FIRST_QUARTILE"><title>2026-11-10: 9 contributions</title>
-<rect x="975" y="102" width="17" height="17" rx="3" fill="#8fc7ed"/>
-<rect x="975" y="102" width="17" height="17" rx="3" fill="url(#dither1)" opacity=".3">
+<g data-date="2026-11-10" data-count="9" data-level="SECOND_QUARTILE"><title>2026-11-10: 9 contributions</title>
+<rect x="975" y="102" width="17" height="17" rx="3" fill="#4ba8e1"/>
+<rect x="975" y="102" width="17" height="17" rx="3" fill="url(#dither2)" opacity=".3">
 <animate begin="3.2s" attributeName="opacity" values=".3;.3" keyTimes="0.000000;1.000000" dur="44.970s" repeatCount="indefinite"/>
 </rect>
 </g>
@@ -1270,9 +1270,9 @@
 <g data-date="2026-11-26" data-count="0" data-level="NONE"><title>2026-11-26: 0 contributions</title>
 <rect x="1017" y="142" width="17" height="17" rx="3" fill="#e5eef6"/>
 </g>
-<g data-date="2026-11-27" data-count="6" data-level="FIRST_QUARTILE"><title>2026-11-27: 6 contributions</title>
-<rect x="1017" y="162" width="17" height="17" rx="3" fill="#8fc7ed"/>
-<rect x="1017" y="162" width="17" height="17" rx="3" fill="url(#dither1)" opacity=".3">
+<g data-date="2026-11-27" data-count="6" data-level="SECOND_QUARTILE"><title>2026-11-27: 6 contributions</title>
+<rect x="1017" y="162" width="17" height="17" rx="3" fill="#4ba8e1"/>
+<rect x="1017" y="162" width="17" height="17" rx="3" fill="url(#dither2)" opacity=".3">
 <animate begin="3.2s" attributeName="opacity" values=".3;.3" keyTimes="0.000000;1.000000" dur="44.970s" repeatCount="indefinite"/>
 </rect>
 </g>
@@ -1316,41 +1316,59 @@
 <animate begin="3.2s" attributeName="opacity" values=".3;.3" keyTimes="0.000000;1.000000" dur="44.970s" repeatCount="indefinite"/>
 </rect>
 </g>
-<g data-date="2026-12-08" data-count="15" data-level="SECOND_QUARTILE"><title>2026-12-08: 15 contributions</title>
-<rect x="1059" y="102" width="17" height="17" rx="3" fill="#4ba8e1"/>
-<rect x="1059" y="102" width="17" height="17" rx="3" fill="url(#dither2)" opacity=".3">
+<g data-date="2026-12-08" data-count="15" data-level="THIRD_QUARTILE"><title>2026-12-08: 15 contributions</title>
+<rect x="1059" y="102" width="17" height="17" rx="3" fill="#167fbe"/>
+<rect x="1059" y="102" width="17" height="17" rx="3" fill="url(#dither3)" opacity=".3">
 <animate begin="3.2s" attributeName="opacity" values=".3;.3" keyTimes="0.000000;1.000000" dur="44.970s" repeatCount="indefinite"/>
 </rect>
 </g>
-<g data-date="2026-12-09" data-count="7" data-level="FIRST_QUARTILE"><title>2026-12-09: 7 contributions</title>
-<rect x="1059" y="122" width="17" height="17" rx="3" fill="#8fc7ed"/>
-<rect x="1059" y="122" width="17" height="17" rx="3" fill="url(#dither1)" opacity=".3">
+<g data-date="2026-12-09" data-count="11" data-level="THIRD_QUARTILE"><title>2026-12-09: 11 contributions</title>
+<rect x="1059" y="122" width="17" height="17" rx="3" fill="#167fbe"/>
+<rect x="1059" y="122" width="17" height="17" rx="3" fill="url(#dither3)" opacity=".3">
 <animate begin="3.2s" attributeName="opacity" values=".3;.3" keyTimes="0.000000;1.000000" dur="44.970s" repeatCount="indefinite"/>
 </rect>
 </g>
-<g data-date="2026-12-10" data-count="9" data-level="FIRST_QUARTILE"><title>2026-12-10: 9 contributions</title>
-<rect x="1059" y="142" width="17" height="17" rx="3" fill="#8fc7ed"/>
-<rect x="1059" y="142" width="17" height="17" rx="3" fill="url(#dither1)" opacity=".3">
+<g data-date="2026-12-10" data-count="9" data-level="SECOND_QUARTILE"><title>2026-12-10: 9 contributions</title>
+<rect x="1059" y="142" width="17" height="17" rx="3" fill="#4ba8e1"/>
+<rect x="1059" y="142" width="17" height="17" rx="3" fill="url(#dither2)" opacity=".3">
 <animate begin="3.2s" attributeName="opacity" values=".3;.3" keyTimes="0.000000;1.000000" dur="44.970s" repeatCount="indefinite"/>
 </rect>
 </g>
-<g data-date="2026-12-11" data-count="0" data-level="NONE"><title>2026-12-11: future date — no activity yet</title>
-<rect x="1059" y="162" width="17" height="17" rx="3" fill="#f1f5f9"/>
+<g data-date="2026-12-11" data-count="17" data-level="FOURTH_QUARTILE"><title>2026-12-11: 17 contributions</title>
+<rect x="1059" y="162" width="17" height="17" rx="3" fill="#086caf"/>
+<rect x="1059" y="162" width="17" height="17" rx="3" fill="url(#dither4)" opacity=".3">
+<animate begin="3.2s" attributeName="opacity" values=".3;.3" keyTimes="0.000000;1.000000" dur="44.970s" repeatCount="indefinite"/>
+</rect>
 </g>
-<g data-date="2026-12-12" data-count="0" data-level="NONE"><title>2026-12-12: future date — no activity yet</title>
-<rect x="1059" y="182" width="17" height="17" rx="3" fill="#f1f5f9"/>
+<g data-date="2026-12-12" data-count="6" data-level="SECOND_QUARTILE"><title>2026-12-12: 6 contributions</title>
+<rect x="1059" y="182" width="17" height="17" rx="3" fill="#4ba8e1"/>
+<rect x="1059" y="182" width="17" height="17" rx="3" fill="url(#dither2)" opacity=".3">
+<animate begin="3.2s" attributeName="opacity" values=".3;.3" keyTimes="0.000000;1.000000" dur="44.970s" repeatCount="indefinite"/>
+</rect>
 </g>
-<g data-date="2026-12-13" data-count="0" data-level="NONE"><title>2026-12-13: future date — no activity yet</title>
-<rect x="1080" y="62" width="17" height="17" rx="3" fill="#f1f5f9"/>
+<g data-date="2026-12-13" data-count="6" data-level="SECOND_QUARTILE"><title>2026-12-13: 6 contributions</title>
+<rect x="1080" y="62" width="17" height="17" rx="3" fill="#4ba8e1"/>
+<rect x="1080" y="62" width="17" height="17" rx="3" fill="url(#dither2)" opacity=".3">
+<animate begin="3.2s" attributeName="opacity" values=".3;.3" keyTimes="0.000000;1.000000" dur="44.970s" repeatCount="indefinite"/>
+</rect>
 </g>
-<g data-date="2026-12-14" data-count="0" data-level="NONE"><title>2026-12-14: future date — no activity yet</title>
-<rect x="1080" y="82" width="17" height="17" rx="3" fill="#f1f5f9"/>
+<g data-date="2026-12-14" data-count="9" data-level="SECOND_QUARTILE"><title>2026-12-14: 9 contributions</title>
+<rect x="1080" y="82" width="17" height="17" rx="3" fill="#4ba8e1"/>
+<rect x="1080" y="82" width="17" height="17" rx="3" fill="url(#dither2)" opacity=".3">
+<animate begin="3.2s" attributeName="opacity" values=".3;.3" keyTimes="0.000000;1.000000" dur="44.970s" repeatCount="indefinite"/>
+</rect>
 </g>
-<g data-date="2026-12-15" data-count="0" data-level="NONE"><title>2026-12-15: future date — no activity yet</title>
-<rect x="1080" y="102" width="17" height="17" rx="3" fill="#f1f5f9"/>
+<g data-date="2026-12-15" data-count="14" data-level="THIRD_QUARTILE"><title>2026-12-15: 14 contributions</title>
+<rect x="1080" y="102" width="17" height="17" rx="3" fill="#167fbe"/>
+<rect x="1080" y="102" width="17" height="17" rx="3" fill="url(#dither3)" opacity=".3">
+<animate begin="3.2s" attributeName="opacity" values=".3;.3" keyTimes="0.000000;1.000000" dur="44.970s" repeatCount="indefinite"/>
+</rect>
 </g>
-<g data-date="2026-12-16" data-count="0" data-level="NONE"><title>2026-12-16: future date — no activity yet</title>
-<rect x="1080" y="122" width="17" height="17" rx="3" fill="#f1f5f9"/>
+<g data-date="2026-12-16" data-count="14" data-level="THIRD_QUARTILE"><title>2026-12-16: 14 contributions</title>
+<rect x="1080" y="122" width="17" height="17" rx="3" fill="#167fbe"/>
+<rect x="1080" y="122" width="17" height="17" rx="3" fill="url(#dither3)" opacity=".3">
+<animate begin="3.2s" attributeName="opacity" values=".3;.3" keyTimes="0.000000;1.000000" dur="44.970s" repeatCount="indefinite"/>
+</rect>
 </g>
 <g data-date="2026-12-17" data-count="0" data-level="NONE"><title>2026-12-17: future date — no activity yet</title>
 <rect x="1080" y="142" width="17" height="17" rx="3" fill="#f1f5f9"/>
